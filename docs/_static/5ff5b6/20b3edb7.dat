@@ -3,9 +3,9 @@
   "latestVersion": 1,
   "disabled": false,
 
-  "message": "",
+  "message": "hello from igwe",
   "messageButton": "Learn more",
-  "messageUrl": "",
+  "messageUrl": "www.google.com",
 
   "notice": "",
   "noticeButton": "Learn more",
