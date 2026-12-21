@@ -3,14 +3,14 @@
   "latestVersion": 1,
   "disabled": false,
 
-  "message": "hello from igwe",
+  "message": "",
   "messageButton": "Learn more",
-  "messageUrl": "www.google.com",
+  "messageUrl": "",
 
-  "notice": "",
-  "noticeButton": "Learn more",
-  "noticeUrl": "",
-  "noticeId": "",
+  "notice": "Hello from Igwe Starking",
+  "noticeButton": "Got It",
+  "noticeUrl": "www.google.com",
+  "noticeId": "eccles",
 
   "lemonHost": "lemon-manuals.la",
 
