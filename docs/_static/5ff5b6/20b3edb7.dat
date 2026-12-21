@@ -1,6 +1,6 @@
 {
   "minVersion": 1,
-  "latestVersion": 3,
+  "latestVersion": 1,
   "disabled": false,
 
   "message": "",
@@ -9,7 +9,7 @@
 
   "notice": "Hello from Igwe Starking",
   "noticeButton": "Got It",
-  "noticeUrl": "www.google.com",
+  "noticeUrl": "https://www.google.com",
   "noticeId": "eccles",
 
   "lemonHost": "lemon-manuals.la",
