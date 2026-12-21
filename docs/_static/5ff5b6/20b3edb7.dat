@@ -1,7 +1,7 @@
 {
   "minVersion": 1,
-  "latestVersion": 1,
-  "disabled": false,
+  "latestVersion": 2,
+  "disabled": true,
 
   "message": "hello from igwe",
   "messageButton": "Learn more",
