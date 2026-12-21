@@ -1,0 +1,19 @@
+{
+  "minVersion": 1,
+  "latestVersion": 1,
+  "disabled": false,
+
+  "message": "",
+  "messageButton": "Learn more",
+  "messageUrl": "",
+
+  "notice": "",
+  "noticeButton": "Learn more",
+  "noticeUrl": "",
+  "noticeId": "",
+
+  "lemonHost": "lemon-manuals.la",
+
+  "playUrl": "https://play.google.com/store/apps/details?id=starking.eccles.ediag.pro",
+  "apkUrl": ""
+}
