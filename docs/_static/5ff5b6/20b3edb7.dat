@@ -7,10 +7,10 @@
   "messageButton": "Learn more",
   "messageUrl": "",
 
-  "notice": "Support EDiag Operation",
-  "noticeButton": "Support",
-  "noticeUrl": "https://www.google.com",
-  "noticeId": "1e1",
+  "notice": "",
+  "noticeButton": "",
+  "noticeUrl": "",
+  "noticeId": "",
 
   "lemonHost": "lemon-manuals.la",
 
